@@ -4,7 +4,7 @@
   function zhNow() { return curPath().indexOf('/zh/') === 0; }
   var EN_ADDR = '1F, Building A2(1), Tonglu Industrial Zone, No. 70 Tongxin Road, Tongxin Community, Baolong Street, Longgang District, Shenzhen, Guangdong, China';
   var ZH_ADDR = '\u5e7f\u4e1c\u7701\u6df1\u5733\u5e02\u9f99\u5c97\u533a\u5b9d\u9f99\u8857\u9053\u540c\u5fc3\u793e\u533a\u540c\u5fc3\u8def70\u53f7\u540c\u8def\u5de5\u4e1a\u533aA2(1)\u680b1\u697c';
-  var TEL = '+86 13059173747';
+  var TEL = '+86 18118763935';
 
   function footerLine() {
     var zh = zhNow();
@@ -17,7 +17,7 @@
     p.appendChild(document.createElement('br'));
     p.appendChild(document.createTextNode(zh ? '\u7535\u8bdd\uff1a' : 'Tel: '));
     var a = document.createElement('a');
-    a.href = 'tel:+8613059173747';
+    a.href = 'tel:+8618118763935';
     a.setAttribute('style', 'color:inherit;text-decoration:underline');
     a.textContent = TEL;
     p.appendChild(a);
@@ -64,7 +64,7 @@
       + '<h2 id="factory-contact-title" style="margin:0 0 18px;font-size:24px;line-height:1.3">' + title + '</h2>'
       + '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px 30px">'
       + '<div><h3 style="' + H3 + '">' + (zh ? '\u7535\u8bdd / Telephone' : 'Telephone') + '</h3>'
-      + '<a href="tel:+8613059173747" style="display:inline-block;margin:2px 0 0;font-size:20px;font-weight:700;color:#173d35;text-decoration:none">' + TEL + '</a>'
+      + '<a href="tel:+8618118763935" style="display:inline-block;margin:2px 0 0;font-size:20px;font-weight:700;color:#173d35;text-decoration:none">' + TEL + '</a>'
       + '<p style="' + P + '">' + telNote + '</p></div>'
       + '<div><h3 style="' + H3 + '">' + (zh ? '\u5de5\u5382\u5730\u5740' : 'Factory address') + '</h3>'
       + '<p style="' + P + '">' + addrMain + '</p><p style="' + SM + '">' + addrAlt + '</p></div>'

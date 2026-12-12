@@ -15,7 +15,7 @@
   'use strict';
 
   var MAIL = 'christoph_enrico@hotmail.com';
-  var WA = 'https://wa.me/8613059173747';
+  var WA = 'https://wa.me/8618118763935';
 
   var T = {
     zh: {
@@ -186,7 +186,7 @@
       '</form>' +
       '<p class="oemx-fine">' + esc(t.fine) + ' <a href="mailto:' + MAIL + '">' + MAIL + '</a></p>' +
       '<div class="oemx-alt"><span>' + esc(t.alt) + '</span>' +
-        '<a href="' + WA + '" target="_blank" rel="noopener noreferrer">WhatsApp +86 130 5917 3747</a></div>' +
+        '<a href="' + WA + '" target="_blank" rel="noopener noreferrer">WhatsApp +86 181 1876 3935</a></div>' +
       '<div class="oemx-incl"><p>' + esc(t.inclT) + '</p><ul>' +
         t.incl.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
 
@@ -283,7 +283,7 @@
       '<div class="oemx-next"><p>' + esc(t.nextT) + '</p><ul>' +
         t.next.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>' +
       '<div class="oemx-alt"><span>' + esc(t.alt) + '</span>' +
-        '<a href="' + WA + '" target="_blank" rel="noopener noreferrer">WhatsApp +86 130 5917 3747</a></div>';
+        '<a href="' + WA + '" target="_blank" rel="noopener noreferrer">WhatsApp +86 181 1876 3935</a></div>';
   }
 
   function showFail(aside, t, v) {
