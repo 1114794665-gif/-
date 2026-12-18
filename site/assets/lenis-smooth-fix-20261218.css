@@ -1,0 +1,30 @@
+/* Lenis 平滑滚动修复 2026-12-18
+   问题：多个 bundle 里都有 html{scroll-behavior:smooth}，与 Lenis 的
+   rAF 平滑滚动叠加，导致滚动抽搐/顿挫。Lenis 官方要求 scroll-behavior:auto。
+   本文件在所有页面最后加载，用 !important 强制覆盖，并补齐 Lenis 必需样式。*/
+
+html,
+html.lenis {
+  scroll-behavior: auto !important;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
